@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AnuragManikuttanK/leetcode/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AnuragManikuttanK/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/AnuragManikuttanK/leetcode/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/AnuragManikuttanK/leetcode/tree/master/0392-is-subsequence) |
 | [0415-add-strings](https://github.com/AnuragManikuttanK/leetcode/tree/master/0415-add-strings) |
 | [0771-jewels-and-stones](https://github.com/AnuragManikuttanK/leetcode/tree/master/0771-jewels-and-stones) |
 | [1002-find-common-characters](https://github.com/AnuragManikuttanK/leetcode/tree/master/1002-find-common-characters) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/AnuragManikuttanK/leetcode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/AnuragManikuttanK/leetcode/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AnuragManikuttanK/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/AnuragManikuttanK/leetcode/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AnuragManikuttanK/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/AnuragManikuttanK/leetcode/tree/master/1768-merge-strings-alternately) |
 | [3983-subsequence-after-one-replacement](https://github.com/AnuragManikuttanK/leetcode/tree/master/3983-subsequence-after-one-replacement) |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/AnuragManikuttanK/leetcode/tree/master/0070-climbing-stairs) |
+| [0392-is-subsequence](https://github.com/AnuragManikuttanK/leetcode/tree/master/0392-is-subsequence) |
 ## Memoization
 |  |
 | ------- |
