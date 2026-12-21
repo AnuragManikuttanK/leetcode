@@ -267,4 +267,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/AnuragManikuttanK/leetcode/tree/master/0643-maximum-average-subarray-i) |
+## Design
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/AnuragManikuttanK/leetcode/tree/master/0933-number-of-recent-calls) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/AnuragManikuttanK/leetcode/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/AnuragManikuttanK/leetcode/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
