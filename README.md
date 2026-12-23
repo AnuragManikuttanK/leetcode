@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/AnuragManikuttanK/leetcode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/AnuragManikuttanK/leetcode/tree/master/0392-is-subsequence) |
 | [0415-add-strings](https://github.com/AnuragManikuttanK/leetcode/tree/master/0415-add-strings) |
+| [0443-string-compression](https://github.com/AnuragManikuttanK/leetcode/tree/master/0443-string-compression) |
 | [0771-jewels-and-stones](https://github.com/AnuragManikuttanK/leetcode/tree/master/0771-jewels-and-stones) |
 | [1002-find-common-characters](https://github.com/AnuragManikuttanK/leetcode/tree/master/1002-find-common-characters) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AnuragManikuttanK/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/AnuragManikuttanK/leetcode/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AnuragManikuttanK/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/AnuragManikuttanK/leetcode/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/AnuragManikuttanK/leetcode/tree/master/0443-string-compression) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AnuragManikuttanK/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/AnuragManikuttanK/leetcode/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnuragManikuttanK/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
