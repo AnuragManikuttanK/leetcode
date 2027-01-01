@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/AnuragManikuttanK/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/AnuragManikuttanK/leetcode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/AnuragManikuttanK/leetcode/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AnuragManikuttanK/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AnuragManikuttanK/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Tree
@@ -287,4 +288,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/AnuragManikuttanK/leetcode/tree/master/0334-increasing-triplet-subsequence) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AnuragManikuttanK/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
